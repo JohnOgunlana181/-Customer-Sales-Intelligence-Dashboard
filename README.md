@@ -214,9 +214,8 @@ psql -d your_database -f sql/business_queries.sql
 ## 📬 Contact
 
 **DataLens Analytics**
-- 🔗 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🌐 Portfolio: [datalensanalytics.com](https://datalensanalytics.com)
-- 📧 Email: hello@datalensanalytics.com
+- 🔗 LinkedIn: [linkedin.com/in/yourprofile](https://www.linkedin.com/in/john-ogunlana-baa0a040b)
+- 📧 Email: ogunlanajohn1@gmail.com
 
 ---
 
